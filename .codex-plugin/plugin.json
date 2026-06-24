@@ -1,0 +1,24 @@
+{
+  "name": "brandbook-builder",
+  "version": "0.1.0+codex.20260624125640",
+  "description": "Build polished brand books from a brief, reference assets, and reusable Design OS-style structure.",
+  "author": {
+    "name": "Aiden Kim"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Brandbook Builder",
+    "shortDescription": "Create, style, QA, and deploy brand-book websites.",
+    "longDescription": "Brandbook Builder helps Codex turn brand briefs, reference images, and existing sites into polished Shadcn/Tailwind brand-book websites. It includes separate workflows for briefing, building, and QA/deployment.",
+    "developerName": "Aiden Kim",
+    "category": "Productivity",
+    "capabilities": [
+      "Brand brief structuring",
+      "Design OS-style brand-book architecture",
+      "Shadcn/Tailwind brand-book builds",
+      "Visual-direction variants",
+      "QA and Vercel deployment support"
+    ],
+    "defaultPrompt": "Help me create a polished brand book from a brief and visual references."
+  }
+}
